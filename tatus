@@ -1,0 +1,14 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex ffa08b6..a23d710 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -14,7 +14,7 @@[m [mp {[m
+ </style>[m
+ </head>[m
+ <body>[m
+[31m-    <h1>Welcome to My Deep Skilling Program!</h1>[m
+[32m+[m[32m    <h1>Welcome to Graymatter Deep Skilling!</h1>[m
+     <p>I am learning HTML and CSS.</p>[m
+ </body>[m
+ </html>[m
+\ No newline at end of file[m
